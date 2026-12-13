@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="308" viewBox="0 0 880 308" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d2027"/>
+    <stop offset="0.55" stop-color="#0a161b"/>
+    <stop offset="1" stop-color="#091216"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.1" cy="0.02" r="0.95">
+    <stop offset="0" stop-color="#5eead4" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#67e8f9" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5eead4"/>
+    <stop offset="1" stop-color="#67e8f9"/>
+  </linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5eead4"/>
+    <stop offset="1" stop-color="#60a5fa"/>
+  </linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#7be0d1" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+  <clipPath id="card"><rect width="880" height="4000" rx="20"/></clipPath>
+</defs>
+<rect width="880" height="308" rx="20" fill="url(#bg)"/>
+<rect width="880" height="308" rx="20" fill="url(#grid)"/>
+<rect width="880" height="308" rx="20" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="879" height="307" rx="19.5" fill="none" stroke="#1b3038"/>
+
+<text x="40" y="40" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="17" font-weight="700" fill="#34d399">&gt; PROJECTS</text>
+<line x1="158" y1="34" x2="840" y2="34" stroke="#1b3038"/>
+<g>
+  <rect x="40" y="58" width="392" height="100" rx="14" fill="undefined" stroke="#14262d"/>
+  <rect x="40" y="58" width="392" height="100" rx="14" fill="#7c9cff" fill-opacity="0.05"/>
+  <g transform="translate(54 82)">
+    <rect width="52" height="52" rx="10" fill="#0b1a1f" stroke="#14262d"/>
+    <rect x="24.0" y="8.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="20.0" y="12.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="28.0" y="12.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="8.0" y="20.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="32.0" y="20.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="36.0" y="20.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="40.0" y="20.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="8.0" y="24.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="12.0" y="28.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="16.0" y="28.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="20.0" y="28.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="24.0" y="28.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="36.0" y="28.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="20.0" y="32.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="32.0" y="32.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="36.0" y="32.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="40.0" y="32.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="28.0" y="36.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="32.0" y="36.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="20.0" y="40.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><rect x="24.0" y="40.0" width="4.0" height="4.0" fill="#7c9cff" fill-opacity="0.9"/><g>
+    <rect x="8.0" y="8.0" width="12.0" height="12.0" fill="#7c9cff" fill-opacity="0.9"/>
+    <rect x="12.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="32.0" y="8.0" width="12.0" height="12.0" fill="#7c9cff" fill-opacity="0.9"/>
+    <rect x="36.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="8.0" y="32.0" width="12.0" height="12.0" fill="#7c9cff" fill-opacity="0.9"/>
+    <rect x="12.0" y="36.0" width="4.0" height="4.0" fill="undefined"/>
+  </g>
+  </g>
+  <text x="118" y="92" font-size="15.5" font-weight="700" fill="#e8f4f2">KIROSHI</text>
+  <text x="118" y="114" font-size="12" fill="#93a9ac">HSK-matched Chinese learning app on…</text>
+  <text x="118" y="136" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#7c9cff" fill-opacity="0.9">JAVASCRIPT</text>
+</g><g>
+  <rect x="448" y="58" width="392" height="100" rx="14" fill="undefined" stroke="#14262d"/>
+  <rect x="448" y="58" width="392" height="100" rx="14" fill="#7dd3a8" fill-opacity="0.05"/>
+  <g transform="translate(462 82)">
+    <rect width="52" height="52" rx="10" fill="#0b1a1f" stroke="#14262d"/>
+    <rect x="20.0" y="12.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="24.0" y="12.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="12.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="20.0" y="16.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="16.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="20.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="32.0" y="20.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="36.0" y="20.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="40.0" y="20.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="16.0" y="24.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="20.0" y="24.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="24.0" y="24.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="24.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="32.0" y="24.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="16.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="20.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="24.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="32.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="36.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="40.0" y="28.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="24.0" y="32.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="32.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="40.0" y="32.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="40.0" y="36.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="20.0" y="40.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="24.0" y="40.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><rect x="28.0" y="40.0" width="4.0" height="4.0" fill="#7dd3a8" fill-opacity="0.9"/><g>
+    <rect x="8.0" y="8.0" width="12.0" height="12.0" fill="#7dd3a8" fill-opacity="0.9"/>
+    <rect x="12.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="32.0" y="8.0" width="12.0" height="12.0" fill="#7dd3a8" fill-opacity="0.9"/>
+    <rect x="36.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="8.0" y="32.0" width="12.0" height="12.0" fill="#7dd3a8" fill-opacity="0.9"/>
+    <rect x="12.0" y="36.0" width="4.0" height="4.0" fill="undefined"/>
+  </g>
+  </g>
+  <text x="526" y="92" font-size="15.5" font-weight="700" fill="#e8f4f2">YuniT</text>
+  <text x="526" y="114" font-size="12" fill="#93a9ac">AI-powered travel planning with generated…</text>
+  <text x="526" y="136" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#7dd3a8" fill-opacity="0.9">PRIVATE  ·  TYPESCRIPT</text>
+</g><g>
+  <rect x="40" y="174" width="392" height="100" rx="14" fill="undefined" stroke="#14262d"/>
+  <rect x="40" y="174" width="392" height="100" rx="14" fill="#c4a2ff" fill-opacity="0.05"/>
+  <g transform="translate(54 198)">
+    <rect width="52" height="52" rx="10" fill="#0b1a1f" stroke="#14262d"/>
+    <rect x="24.0" y="8.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="28.0" y="8.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="20.0" y="12.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="24.0" y="12.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="28.0" y="12.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="24.0" y="16.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="28.0" y="16.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="8.0" y="20.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="12.0" y="20.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="36.0" y="20.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="40.0" y="20.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="8.0" y="24.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="12.0" y="24.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="20.0" y="24.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="24.0" y="24.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="8.0" y="28.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="12.0" y="28.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="16.0" y="28.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="20.0" y="28.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="28.0" y="28.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="32.0" y="28.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="20.0" y="32.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="36.0" y="32.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="20.0" y="36.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="24.0" y="36.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="32.0" y="36.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="20.0" y="40.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="24.0" y="40.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><rect x="28.0" y="40.0" width="4.0" height="4.0" fill="#c4a2ff" fill-opacity="0.9"/><g>
+    <rect x="8.0" y="8.0" width="12.0" height="12.0" fill="#c4a2ff" fill-opacity="0.9"/>
+    <rect x="12.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="32.0" y="8.0" width="12.0" height="12.0" fill="#c4a2ff" fill-opacity="0.9"/>
+    <rect x="36.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="8.0" y="32.0" width="12.0" height="12.0" fill="#c4a2ff" fill-opacity="0.9"/>
+    <rect x="12.0" y="36.0" width="4.0" height="4.0" fill="undefined"/>
+  </g>
+  </g>
+  <text x="118" y="208" font-size="15.5" font-weight="700" fill="#e8f4f2">Marvin Router</text>
+  <text x="118" y="230" font-size="12" fill="#93a9ac">LLM subscription gateway with pooled keys…</text>
+  <text x="118" y="252" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#c4a2ff" fill-opacity="0.9">PRIVATE  ·  PYTHON</text>
+</g><g>
+  <rect x="448" y="174" width="392" height="100" rx="14" fill="undefined" stroke="#14262d"/>
+  <rect x="448" y="174" width="392" height="100" rx="14" fill="#f7c873" fill-opacity="0.05"/>
+  <g transform="translate(462 198)">
+    <rect width="52" height="52" rx="10" fill="#0b1a1f" stroke="#14262d"/>
+    <rect x="20.0" y="8.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="24.0" y="8.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="8.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="24.0" y="12.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="12.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="8.0" y="20.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="20.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="32.0" y="20.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="36.0" y="20.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="40.0" y="20.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="24.0" y="24.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="24.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="32.0" y="24.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="16.0" y="28.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="20.0" y="32.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="24.0" y="32.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="32.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="32.0" y="32.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="36.0" y="32.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="20.0" y="36.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="36.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="32.0" y="36.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="36.0" y="36.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="40.0" y="36.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="24.0" y="40.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="28.0" y="40.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="32.0" y="40.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><rect x="36.0" y="40.0" width="4.0" height="4.0" fill="#f7c873" fill-opacity="0.9"/><g>
+    <rect x="8.0" y="8.0" width="12.0" height="12.0" fill="#f7c873" fill-opacity="0.9"/>
+    <rect x="12.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="32.0" y="8.0" width="12.0" height="12.0" fill="#f7c873" fill-opacity="0.9"/>
+    <rect x="36.0" y="12.0" width="4.0" height="4.0" fill="undefined"/>
+  </g><g>
+    <rect x="8.0" y="32.0" width="12.0" height="12.0" fill="#f7c873" fill-opacity="0.9"/>
+    <rect x="12.0" y="36.0" width="4.0" height="4.0" fill="undefined"/>
+  </g>
+  </g>
+  <text x="526" y="208" font-size="15.5" font-weight="700" fill="#e8f4f2">pandas-sales</text>
+  <text x="526" y="230" font-size="12" fill="#93a9ac">Pandas notebook for slicing sales data.</text>
+  <text x="526" y="252" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#f7c873" fill-opacity="0.9">PYTHON</text>
+</g>
+
+</svg>
