@@ -7,6 +7,7 @@
  */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { createHash } from "node:crypto";
 
 /* ------------------------------------------------------------------ config */
 
@@ -558,6 +559,20 @@ async function main() {
   for (const [path, svg] of Object.entries(files)) {
     await writeFile(path, svg);
     console.log(`wrote ${path} (${(svg.length / 1024).toFixed(1)} KB)`);
+  }
+
+  // GitHub's image proxy caches by URL forever, so a redrawn card at the same
+  // path would keep serving the old picture. Stamp each src with a content hash:
+  // stable while the art is unchanged, new URL as soon as it isn't.
+  if (existsSync("README.md")) {
+    let readme = await readFile("README.md", "utf8");
+    for (const [path, svg] of Object.entries(files)) {
+      const v = createHash("sha1").update(svg).digest("hex").slice(0, 10);
+      const re = new RegExp(`(${path.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})(\\?v=[a-f0-9]+)?`, "g");
+      readme = readme.replace(re, `$1?v=${v}`);
+    }
+    await writeFile("README.md", readme);
+    console.log("stamped README image URLs");
   }
 }
 

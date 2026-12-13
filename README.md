@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Imran Ruz — full-stack developer" width="880" />
+<img src="assets/hero.svg?v=7109c02f9b" alt="Imran Ruz — full-stack developer" width="880" />
 
 <br />
 
-<img src="assets/activity.svg" alt="Contribution activity for the last 90 days and the full year" width="880" />
+<img src="assets/activity.svg?v=b193127df2" alt="Contribution activity for the last 90 days and the full year" width="880" />
 
 <br />
 
-<img src="assets/signal.svg" alt="Profile signal: stars, contributions, repos, followers" width="880" />
+<img src="assets/signal.svg?v=699ec50905" alt="Profile signal: stars, contributions, repos, followers" width="880" />
 
 <br />
 
-<img src="assets/projects.svg" alt="Selected projects" width="880" />
+<img src="assets/projects.svg?v=46c4726955" alt="Selected projects" width="880" />
 
 </div>
 
