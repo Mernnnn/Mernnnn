@@ -346,12 +346,13 @@ function renderActivity(d) {
   const peakY = py(days[peak].contributionCount);
   const badgeW = 112;
   const badgeX = Math.min(Math.max(peakX - badgeW / 2, x0), x1 - badgeW);
+  const badgeY = Math.min(Math.max(peakY - 36, chartTop + 4), chartBottom - 40);
 
   const peakDay = days[peak];
   const stats = [
     { v: compact(d.last90Total), l: "CONTRIBUTIONS · 90D", c: C.mint },
     { v: `${d.activeDays90}`, l: "ACTIVE DAYS", c: C.text },
-    { v: `${peakDay.count}`, l: `BEST DAY · ${shortDate(peakDay.date)}`.toUpperCase(), c: C.text },
+    { v: `${peakDay.contributionCount}`, l: `BEST DAY · ${shortDate(peakDay.date)}`.toUpperCase(), c: C.text },
     { v: `${d.current}d`, l: "CURRENT STREAK", c: C.text },
   ];
   const colW = (x1 - x0) / stats.length;
@@ -375,8 +376,8 @@ ${statSvg}
 <path d="${line}" fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="${peakX.toFixed(1)}" cy="${peakY.toFixed(1)}" r="4.5" fill="#0a161b" stroke="${C.cyan}" stroke-width="2"/>
 <g>
-  <rect x="${badgeX.toFixed(1)}" y="${(peakY - 36).toFixed(1)}" width="${badgeW}" height="22" rx="11" fill="#0f2229" stroke="${C.stroke}"/>
-  <text x="${(badgeX + badgeW / 2).toFixed(1)}" y="${(peakY - 21).toFixed(1)}" font-family="${MONO}" font-size="10" fill="${C.cyan}" text-anchor="middle">PEAK · ${esc(shortDate(days[peak].date))} · ${days[peak].contributionCount}</text>
+  <rect x="${badgeX.toFixed(1)}" y="${badgeY.toFixed(1)}" width="${badgeW}" height="22" rx="11" fill="#0f2229" stroke="${C.stroke}"/>
+  <text x="${(badgeX + badgeW / 2).toFixed(1)}" y="${(badgeY + 15).toFixed(1)}" font-family="${MONO}" font-size="10" fill="${C.cyan}" text-anchor="middle">PEAK · ${esc(shortDate(days[peak].date))} · ${days[peak].contributionCount}</text>
 </g>
 ${ticks}
 ${cells}
