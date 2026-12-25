@@ -1706,6 +1706,10 @@
               {
                 "date": "2026-12-24",
                 "contributionCount": 0
+              },
+              {
+                "date": "2026-12-25",
+                "contributionCount": 0
               }
             ]
           }
@@ -3237,6 +3241,10 @@
     {
       "date": "2026-12-24",
       "contributionCount": 0
+    },
+    {
+      "date": "2026-12-25",
+      "contributionCount": 0
     }
   ],
   "repos": [
@@ -3283,10 +3291,6 @@
     "count": 7
   },
   "last90": [
-    {
-      "date": "2026-09-26",
-      "contributionCount": 0
-    },
     {
       "date": "2026-09-27",
       "contributionCount": 0
@@ -3641,6 +3645,10 @@
     },
     {
       "date": "2026-12-24",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-25",
       "contributionCount": 0
     }
   ],
